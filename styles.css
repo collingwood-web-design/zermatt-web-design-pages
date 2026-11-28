@@ -420,7 +420,8 @@ html[lang="fr"] .cwd-orbit-step > text:first-of-type {
 .has-sticky-hero #main > #featured-work,
 .has-sticky-hero #main > .proof:not(.proof--clients),
 .has-sticky-hero #main > .gfx-logos,
-.has-sticky-hero #main > .wd-process {
+.has-sticky-hero #main > .wd-process,
+.has-sticky-hero #main > .seo-improve {
   background-color: var(--fog);
 }
 
@@ -431,8 +432,17 @@ html[lang="fr"] .cwd-orbit-step > text:first-of-type {
 
 .has-sticky-hero #main > .gfx-apps,
 .has-sticky-hero #main > .gfx-format,
-.has-sticky-hero #main > .wd-featured-case {
+.has-sticky-hero #main > .wd-featured-case,
+.has-sticky-hero #main > .seo-band {
   background-color: #0a0a0a;
+}
+
+.has-sticky-hero #main > .seo-bridge {
+  background-color: var(--paper);
+}
+
+.has-sticky-hero #main > .seo-pair {
+  box-shadow: 0 -14px 36px rgba(0, 0, 0, 0.28);
 }
 
 .has-sticky-hero .site-footer {
