@@ -407,6 +407,28 @@ html[lang="fr"] .cwd-orbit-step > text:first-of-type {
 .has-sticky-hero .site-footer {
   position: relative;
   z-index: 2;
+  /* Default opaque fill so the stuck hero never shows through
+     transparent sections. Sections with their own background keep it
+     via equal/higher specificity rules later in this file. */
+  background-color: #fff;
+}
+
+.has-sticky-hero #main > .impact-dial {
+  background-color: #050505;
+}
+
+.has-sticky-hero #main > #featured-work,
+.has-sticky-hero #main > .proof:not(.proof--clients) {
+  background-color: var(--fog);
+}
+
+.has-sticky-hero #main > .ticker,
+.has-sticky-hero #main > .services-banner {
+  background-color: var(--red);
+}
+
+.has-sticky-hero .site-footer {
+  background-color: #0a0a0a;
 }
 
 .has-sticky-hero .impact-dial {
@@ -6619,6 +6641,10 @@ h1.contact-aside-title {
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
   overflow-x: clip;
+}
+
+.seo-faq {
+  background: #fff;
 }
 
 .seo-text-link {
