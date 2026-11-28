@@ -418,13 +418,21 @@ html[lang="fr"] .cwd-orbit-step > text:first-of-type {
 }
 
 .has-sticky-hero #main > #featured-work,
-.has-sticky-hero #main > .proof:not(.proof--clients) {
+.has-sticky-hero #main > .proof:not(.proof--clients),
+.has-sticky-hero #main > .gfx-logos,
+.has-sticky-hero #main > .wd-process {
   background-color: var(--fog);
 }
 
 .has-sticky-hero #main > .ticker,
 .has-sticky-hero #main > .services-banner {
   background-color: var(--red);
+}
+
+.has-sticky-hero #main > .gfx-apps,
+.has-sticky-hero #main > .gfx-format,
+.has-sticky-hero #main > .wd-featured-case {
+  background-color: #0a0a0a;
 }
 
 .has-sticky-hero .site-footer {
