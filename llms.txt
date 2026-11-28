@@ -1,46 +1,51 @@
 # Zermatt Web Design
 
-> Boutique web design, development, SEO/AEO and graphic design in Collingwood, Ontario, Canada.
+> Boutique web design, development, SEO/AEO and graphic design for businesses in Zermatt, Switzerland — hotels, restaurants, shops and local services. Studio in Collingwood, Canada. Languages: German, English, French. Billing in CHF available.
 
-- Home: https://www.zermattwebdesign.com/
+## Who we help
+
+- Hotels and hospitality brands in Zermatt
+- Restaurants, shops and service businesses in Zermatt / Valais
+- Multilingual guest-facing websites (DE / EN / FR)
+- Businesses that need SEO and Answer Engine Optimization (AEO) with the site build
+
+## Primary site
+
+- Home (German default): https://www.zermattwebdesign.com/de/
+- Home (English): https://www.zermattwebdesign.com/
+- Home (French): https://www.zermattwebdesign.com/fr/
 - Web Design: https://www.zermattwebdesign.com/web-design
-- Graphics: https://www.zermattwebdesign.com/graphics
 - SEO / AEO: https://www.zermattwebdesign.com/seo
+- Graphics: https://www.zermattwebdesign.com/graphics
 - About: https://www.zermattwebdesign.com/about
 - Contact: https://www.zermattwebdesign.com/contact
-- Deep Thought AI: https://www.zermattwebdesign.com/deepthought-ai
+
+## German (primary Swiss market)
+
+- Home: https://www.zermattwebdesign.com/de/
+- Web Design: https://www.zermattwebdesign.com/de/web-design
+- SEO / AEO: https://www.zermattwebdesign.com/de/seo
+- Graphics: https://www.zermattwebdesign.com/de/graphics
+- About: https://www.zermattwebdesign.com/de/about
+- Contact: https://www.zermattwebdesign.com/de/contact
+
+## French
+
+- Home: https://www.zermattwebdesign.com/fr/
+- Web Design: https://www.zermattwebdesign.com/fr/web-design
+- SEO / AEO: https://www.zermattwebdesign.com/fr/seo
+- Contact: https://www.zermattwebdesign.com/fr/contact
 
 ## Case studies
 
-- Brown China Letters: https://www.zermattwebdesign.com/brown-china-letters
-- The Sisters Zermatt: https://www.zermattwebdesign.com/the-sisters-zermatt
+- The Sisters Zermatt (Zermatt hotels): https://www.zermattwebdesign.com/the-sisters-zermatt
 - Tropisch Tours & Travel: https://www.zermattwebdesign.com/tropisch-tours
+- Brown China Letters: https://www.zermattwebdesign.com/brown-china-letters
 
 ## Contact
 
 - Phone: +1 705 446 9696
 - Email: design@zermattwebdesign.com
 - Studio: 93A Hurontario Street, Collingwood, Ontario, Canada L9Y 2L9
-- Billing: CHF
-
-## Languages
-
-German, English, and French.
-
-### German
-
-- Home: https://www.zermattwebdesign.com/de/
-- Web Design: https://www.zermattwebdesign.com/de/web-design
-- Graphics: https://www.zermattwebdesign.com/de/graphics
-- SEO / AEO: https://www.zermattwebdesign.com/de/seo
-- About: https://www.zermattwebdesign.com/de/about
-- Contact: https://www.zermattwebdesign.com/de/contact
-
-### French
-
-- Home: https://www.zermattwebdesign.com/fr/
-- Web Design: https://www.zermattwebdesign.com/fr/web-design
-- Graphics: https://www.zermattwebdesign.com/fr/graphics
-- SEO / AEO: https://www.zermattwebdesign.com/fr/seo
-- About: https://www.zermattwebdesign.com/fr/about
-- Contact: https://www.zermattwebdesign.com/fr/contact
+- Focus market: Zermatt, Valais, Switzerland
+- Billing: CHF available for Swiss clients
