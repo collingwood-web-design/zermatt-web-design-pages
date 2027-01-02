@@ -45,10 +45,27 @@
     let paused = false;
     const speed = 0.55; /* px per frame at ~60fps */
 
-    clientCarousel.addEventListener("mouseenter", () => { paused = true; });
-    clientCarousel.addEventListener("mouseleave", () => { paused = false; });
-    clientCarousel.addEventListener("focusin", () => { paused = true; });
-    clientCarousel.addEventListener("focusout", () => { paused = false; });
+    const syncPaused = () => {
+      paused = clientCarousel.matches(":hover") || clientCarousel.contains(document.activeElement);
+    };
+
+    clientCarousel.addEventListener("mouseenter", syncPaused);
+    clientCarousel.addEventListener("mouseleave", syncPaused);
+    clientCarousel.addEventListener("focusin", (event) => {
+      syncPaused();
+      const link = event.target.closest(".client-slide a");
+      if (!link) return;
+      const slide = link.closest(".client-slide");
+      const carouselRect = clientCarousel.getBoundingClientRect();
+      const slideRect = slide.getBoundingClientRect();
+      if (slideRect.left >= carouselRect.left && slideRect.right <= carouselRect.right) return;
+      clientCarousel.scrollLeft = 0;
+      offset = Math.max(0, slide.offsetLeft - 24);
+      clientTrack.style.transform = `translate3d(${-offset}px, 0, 0)`;
+    });
+    clientCarousel.addEventListener("focusout", () => {
+      requestAnimationFrame(syncPaused);
+    });
 
     const tick = () => {
       if (!paused) {
